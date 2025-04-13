@@ -1,6 +1,4 @@
 
-***
-* 
 # **Kas yra Python?** 🐍
 
 Python - programavimo kalba, dažnai naudojama kurti svetainėms(backendui), bendro pobūdžio programinei įrangai, užduotims automatizuoti ir duomenų analizei atlikti. Python yra bendrosios paskirties kalba, t. y. su ja galima kurti įvairias programas ir ji nėra specializuota kokiems nors konkretiems uždaviniams spręsti.
