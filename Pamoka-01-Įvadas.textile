@@ -1,4 +1,4 @@
-*Kas yra Python?* 🐍
+# *Kas yra Python?* 🐍
 Python - programavimo kalba, dažnai naudojama kurti svetainėms(backendui), bendro pobūdžio programinei įrangai, užduotims automatizuoti ir duomenų analizei atlikti. Python yra bendrosios paskirties kalba, t. y. su ja galima kurti įvairias programas ir ji nėra specializuota kokiems nors konkretiems uždaviniams spręsti.
 
 Python yra dinamiškai tipizuota ( dynamically typed ) kalba. Ką tai reiškia? Priskirdami reikšmę kintamajam Python programoje neturime deklaruoti kintamojo tipo. Kitose kalbose, pavyzdžiui, C, C++, Java ir kt., prieš priskiriant kintamiesiems reikšmes, jų tipai yra griežtai yra deklaruojami išanksto.
