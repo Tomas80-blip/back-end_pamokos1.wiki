@@ -1,1 +1,0 @@
-[Kas yra Python? 🐍](⬇️ Atsisiųsti Python)
