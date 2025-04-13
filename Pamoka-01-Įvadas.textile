@@ -4,12 +4,12 @@ Python - programavimo kalba, dažnai naudojama kurti svetainėms(backendui), ben
 Python yra dinamiškai tipizuota ( dynamically typed ) kalba. Ką tai reiškia? Priskirdami reikšmę kintamajam Python programoje neturime deklaruoti kintamojo tipo. Kitose kalbose, pavyzdžiui, C, C++, Java ir kt., prieš priskiriant kintamiesiems reikšmes, jų tipai yra griežtai yra deklaruojami išanksto.
 
 Python kalboje nekyla jokių problemų, net jei nedeklaruojame kintamojo tipo. Jis pats parenka kintamojo rūšį programos vykdymo metu. Taigi Python yra dinamišką tipizavimą naudojanti kalba.
- p..
+bq
 ***
 ⬇️ *Atsisiųsti Python*
 https://www.python.org/downloads/release/python-31011/
 ❗ Šiame kurse bus naudojama 3.10 "Phyton" versija.
-
+bq
 ***
 ⬇️ *Atsisiųsti PyCharm Community edition*
 https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=windowsARM64&code=PCC
