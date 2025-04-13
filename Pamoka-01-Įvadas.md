@@ -7,12 +7,12 @@ Python yra dinamiškai tipizuota ( dynamically typed ) kalba. Ką tai reiškia? 
 Python kalboje nekyla jokių problemų, net jei nedeklaruojame kintamojo tipo. Jis pats parenka kintamojo rūšį programos vykdymo metu. Taigi Python yra dinamišką tipizavimą naudojanti kalba.
 
 ***
-⬇️ *Atsisiųsti Python*
+# ⬇️ *Atsisiųsti Python*
 https://www.python.org/downloads/release/python-31011/
 ❗ Šiame kurse bus naudojama 3.10 "Phyton" versija.
 
 ***
-⬇️ *Atsisiųsti PyCharm Community edition*
+# ⬇️ *Atsisiųsti PyCharm Community edition*
 https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=windowsARM64&code=PCC
 
 Šiame kurse naudosime PyCharm - integruotą programų kūrimo aplinką (IDE - Integrated development environment).
@@ -21,14 +21,14 @@ Ką reikia padaryti:
 
 ***
 
-💻 Pirmoji programa
+# 💻 Pirmoji programa
 Tradiciškai pirmoji programa, kurią rašo kiekvienas programuotojas, yra Hello, World programa, kur išspausdina terminale šią frazę. Padarykime tą patį:
 <pre><code>print("Hello, World")</code></pre>
 Sveikiname, dabar jūs _kalbate _Python kalba! Pradėkime:
 
 ***
 
-Python operatoriai
+# Python operatoriai
 Python turi daugybę įrankių, kuriais jau galite naudotis. Šiandien apžvelgsime operatorius. Operatoriai yra instrukcijos skirtos nurodyti Python interpretatoriui, ką daryti su pateiktais elementais(kintamaisiais ar duomenimis įrašytais programos tekste). Gera analogija yra operacijos, kurias atliekate su skaičiuotuvu:
 <pre><code>
 Operatorius	Pavadinimas	    Pavyzdys
@@ -62,7 +62,7 @@ Išbandykime juos(naudodami PyCharm arba Idle):
 
 ***
 
-🧠 Pratimai:
+# 🧠 Pratimai:
 •	Išbandykite visas operacijas patys.
 •	Įsitikinkite, kad esate įsidiegę IDE.
 
