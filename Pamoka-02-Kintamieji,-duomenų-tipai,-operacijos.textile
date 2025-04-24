@@ -146,4 +146,25 @@ print(text2[:7])  # Hello W
 print(text2[1:7])  # ello W
 </code></pre>
 
+**Slicing su žingsniu:**
+
+Slicing taip pat galima naudoti su žingsniu (step), leidžiančiu praleisti tam tikrus simbolius. Pvz., text2[1:10:2] grąžins el ol, o text2[::-1] apverčia stringą.
+
+<pre><code>
+# Slicing su žingsniu
+print(text2[1:10:1])  # ello Worl
+print(text2[1:10:2])  # el ol
+print(text2[::2])  # HloWrd
+print(text2[::-1])  # dlroW olleH
+</code></pre>
+
+***
+
+# Stringų Metodai
+Metodai tai yra funkcijos priklausančios tik tam tikriems duomenų tipams. Stringų metodai leidžia atlikti įvairias operacijas su tekstais. Kviečiant str metodus naudojamas . - taško operatorius.
+
+Didžiųjų Raidžių Konvertavimas:
+
+upper() metodas konvertuoja visas stringo raides į didžiąsias raides.
+
 
