@@ -1,4 +1,4 @@
-**Matematiniai Operatoriai**
+#**Matematiniai Operatoriai**
 
 Python palaiko įvairias matematines operacijas, kurios leidžia atlikti skaičiavimus su skaičiais. Štai keletas pagrindinių matematinių operatorių ir kaip jie veikia:
 
