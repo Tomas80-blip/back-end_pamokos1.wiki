@@ -3,7 +3,7 @@ Sąrašas (list) Python kalboje yra kintama duomenų struktūra, kuri gali talpi
 
 Naudojant sąrašus galima atlikti daugybę veiksmų: pridėti naujus elementus, pašalinti esamus, keisti elementus, iteruoti per sąrašą, skaičiuoti elementų skaičių, rikiuoti ir t.t.
 
-Sąrašų metodai
+# Sąrašų metodai
 Išmoksime dirbti su sąrašais ir jų metodais. Bus apžvelgti šie veiksmai:
 * **Tuščio sąrašo sukūrimas**: Norint pradėti dirbti su sąrašu, pirmiausia reikia jį sukurti. Tuščias sąrašas sukuriamas tiesiog parašius [].
 * **Elementų pridėjimas:** append() metodas leidžia pridėti naujus elementus į sąrašo pabaigą. insert() leidžia pridėti elementą į nurodytą poziciją pagal indeksą.
