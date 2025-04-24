@@ -103,4 +103,47 @@ Indeksavimas leidžia pasiekti specifinius simbolius stringe pagal jų poziciją
 
 Štai kaip atrodo stringas "ABCDE" su teigiamais ir neigiamais indeksais:
 
+<pre><code>
+	                 A	B	C	D	E
+Neigiamas indeksas	-5	-4	-3	-2	-1
+Teigiamas indeksas	 0	1	2	3	4
+</code></pre>
+
+<pre><code>
+text1 = "ABCDE"
+text2 = "Hello World"
+
+# Simbolių indeksavimas
+print(text1[0])  # A
+print(text1[2])  # C
+print(text1[4])  # E
+print(text1[-1])  # E
+print(text1[-2])  # D
+</code></pre>
+Stringas text2 = "Hello World" su teigiamais ir neigiamais indeksais:
+
+<pre><code>
+                 	H	e	l	l	o	    W	  o	  r	  l	  d
+Neigiamas indeksas	-11     -10	-9	-8	-7   -6	   -5	  -4	  -3	  -2      -1
+Teigiamas indeksas	0	1	2	3	4     5	    6	   7	   8	   9      10
+</code></pre>
+
+**Slicing - iškarpos:**
+
+Slicing leidžia iškirpti stringo dalis naudojant pradžios ir pabaigos indeksus. Pvz., text1[1:4] grąžins BCD.
+
+<pre><code>
+# Slicing
+print(text1[1:4])  # BCD
+print(text1[1:-1])  # BCD
+
+# Hello World pavyzdžiai
+print(text2[0:5])  # Hello
+print(text2[:5])  # Hello
+print(text2[6:])  # World
+print(text2[6:11])  # World
+print(text2[:7])  # Hello W
+print(text2[1:7])  # ello W
+</code></pre>
+
 
