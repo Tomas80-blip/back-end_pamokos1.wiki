@@ -63,7 +63,7 @@ print(type(numb2))  # <class 'float'>
 print(type(text))  # <class 'str'></code></pre>
 Python turi kelis pagrindinius duomenų tipus: int (sveikieji skaičiai), float (skaičiai su kableliu) ir str (tekstai).
 
-*Matematinės Operacijos su Skirtingais Tipais:*
+**Matematinės Operacijos su Skirtingais Tipais:**
 
 <pre><code>
 # Matematinės operacijos tarp skirtingų tipų
@@ -97,7 +97,7 @@ Jei vartotojas įveda ne skaičių, o tekstą, naudojant int() arba float() funk
 
 Stringų indeksavimas leidžia pasiekti atskirus simbolius ar jų sekas tekstuose.
 
-Indeksavimas:
+**Indeksavimas:**
 
 Indeksavimas leidžia pasiekti specifinius simbolius stringe pagal jų poziciją. Teigiami indeksai skaičiuojami nuo stringo pradžios, o neigiami - nuo pabaigos.
 
@@ -163,8 +163,95 @@ print(text2[::-1])  # dlroW olleH
 # Stringų Metodai
 Metodai tai yra funkcijos priklausančios tik tam tikriems duomenų tipams. Stringų metodai leidžia atlikti įvairias operacijas su tekstais. Kviečiant str metodus naudojamas . - taško operatorius.
 
-Didžiųjų Raidžių Konvertavimas:
+**Didžiųjų Raidžių Konvertavimas:**
 
 upper() metodas konvertuoja visas stringo raides į didžiąsias raides.
+
+<pre><code>
+text = "hello world"
+print(text)  # hello world
+
+# Konvertavimas į didžiąsias raides
+print(text.upper())  # HELLO WORLD
+
+# Originalus text išliks nepakitęs
+print(text)  # hello world
+
+# Išsaugom teksto pakeitimo rezultatą į kitą kintamąjį
+text_u = text.upper()
+print(text_u)  # HELLO WORLD
+</code></pre>
+
+**Simbolių Pasikartojimų Skaičiavimas:**
+
+count() metodas suskaičiuoja, kiek kartų tam tikras simbolis ar simbolių seka pasikartoja stringe.
+
+<pre><code>
+# Simbolių pasikartojimų skaičiavimas
+print(text.count("l"))  # 3
+print(text.count("ll"))  # 1
+</code></pre>
+
+**Indekso Paieška:**
+
+index() metodas grąžina pirmojo nurodyto simbolio ar simbolių sekos atsiradimo indeksą stringe.
+
+<pre><code>
+# Indekso paieška
+print(text.index("l"))  # 2
+print(text.index("world"))  # 6
+</code></pre>
+
+**Indekso Paieška su .find():**
+
+find() metodas panašus į index(), tačiau, jei simbolis ar simbolių seka nerandama, grąžina -1 vietoj klaidos.
+
+<pre><code>
+# Indekso paieška naudojant .find()
+print(text.find("l"))  # 2
+print(text.find("L"))  # -1 (nerasta)
+</code></pre>
+
+**Simbolių Keitimas:**
+
+replace() metodas leidžia pakeisti nurodytus simbolius ar simbolių sekas kitais.
+
+<pre><code>
+# Pakeitimas kitais simboliais
+text_w = text.replace("l", "w")
+print(text_w)  # hewwo worwd
+text_w = text_w.replace("w", "")
+print(text_w)  # heo ord
+</code></pre>
+
+**Tarpų Pašalinimas:**
+
+strip() metodas pašalina tarpus ar kitus nurodytus simbolius iš stringo pradžios ir pabaigos, neliečiant vidurio.
+
+<pre><code>
+# Tarpų pašalinimas
+text2 = "   Welcome class!!!    "
+text2 = text2.strip()
+print(text2)  # Welcome class!!!
+</code></pre>
+
+***
+
+
+# f-string
+**F-stringai:** F-stringai Pythone yra specialia sintakse sudaromi str tipo tekstiniai duomenys, ši priemonė leidžia formatuoti tekstą lengvai ir patogiai. Duomenys prijungiami naudojant {} kaip žymę kintamiesiems.
+
+<pre><code>
+# f-stringai formatuoti stringai, galintys priimti į
+# stringą bet kokius duomenis
+month = "sausis"
+day = 31
+ftext = f"Mėnesis yra {month}, diena {day}d."
+print(ftext)  # Mėnesis yra sausis, diena 31d.
+ftext = f"Mėnesis yra {month}, diena {day - 1}d."
+print(ftext)  # Mėnesis yra sausis, diena 30d.
+</code></pre>
+
+
 
 
