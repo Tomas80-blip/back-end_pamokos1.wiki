@@ -1,6 +1,6 @@
 # Sąlygos programoje, jų naudojimas su if
 
-**Sąlygos programoje**
+# **Sąlygos programoje**
 
 Sąlygos Python programavimo kalboje naudojamos tam, kad būtų galima palyginti reikšmes ir nustatyti, ar kodo fragmentas turėtų būti vykdomas.
 
