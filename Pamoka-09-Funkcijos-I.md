@@ -115,6 +115,31 @@ print(res)  # Pacientas Adomas, priėmė gyd. Pakeitenis
 
 **Apibendrinimas:** Naudojant numatytąsias argumentų reikšmes, galima užtikrinti, kad funkcija veiks net ir be pateiktų argumentų. Keyword argumentai leidžia nurodyti reikšmes konkretiems parametrams pagal pavadinimą.
 
+# Loginiai jungikliai funkcijose
+Funkcijos gali naudoti loginę struktūrą sprendimams priimti pagal argumentus. Loginiai jungikliai leidžia keisti funkcijos elgesį pagal perduotus duomenis. Loginiams jungikliams naudojami keyword argumentai su numatytomis reikšmėmis True arba False
+
+<pre><code>
+# speciali dalybos funkcija vykdanti
+# paprastą dalybą ARBA  dalybą iki sveiko skaičiaus (logika keičiasi)
+# Jei iki_sveiko_sk=False (numatytasis variantas) → paprasta dalyba su /.
+# Jei iki_sveiko_sk=True → sveikojo dalmens dalyba su //
+def dalink_spec(sk1, sk2, iki_sveiko_sk=False):
+    if not iki_sveiko_sk:
+        return sk1 / sk2
+    else:
+        return sk1 // sk2
+
+print(dalink_spec(10, 3, iki_sveiko_sk=False))  # 10 / 3 = 3.333...
+print(dalink_spec(9, 2, iki_sveiko_sk=False))   # 9 / 2 = 4.5
+print(dalink_spec(15, 5, iki_sveiko_sk=False))  # 15 / 5 = 3.0
+
+print(dalink_spec(10, 3, iki_sveiko_sk=True))   # 10 // 3 = 3
+print(dalink_spec(9, 2, iki_sveiko_sk=True))    # 9 // 2 = 4
+print(dalink_spec(15, 5, iki_sveiko_sk=True))   # 15 // 5 = 3
+</code></pre>
+
+**Apibendrinimas:** Loginiai jungikliai leidžia funkcijai grąžinti rezultatą pagal tam tikrą sąlygą. Pavyzdžiui, funkcija is_even patikrina, ar skaičius lyginis.
+
 # Docstringai funkcijose
 Docstringai naudojami funkcijos aprašymui, siekiant aiškiai nurodyti, ką ji daro, kokius argumentus priima ir ką grąžina. Doctringus galima matyti Pycharm užvedos pelės žymeklį ant funkcijos iškvietimo, tas suteikia patogumą išsiaiškinti ką daro viena ar kita funkcija.
 
