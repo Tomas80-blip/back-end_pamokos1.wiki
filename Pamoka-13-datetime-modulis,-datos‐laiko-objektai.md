@@ -1,5 +1,7 @@
 # Paskaita: datetime modulis ir laiko valdymas
 
+# datetime klasė ir datos-laiko skaičiavimai
+
 **Įžanga:** Šioje dalyje apžvelgsime datetime modulį ir jo naudojimą su datomis ir laiku. Naudosime datetime klasę, esančią datetime modulyje, norint manipuliuoti datos ir laiko objektais, juos išskaidyti į sudedamąsias dalis bei atlikti skaičiavimus, pavyzdžiui, nustatyti laiko skirtumus tarp dviejų datų.
 
 **Dabartinės datos-laiko gavimas**
