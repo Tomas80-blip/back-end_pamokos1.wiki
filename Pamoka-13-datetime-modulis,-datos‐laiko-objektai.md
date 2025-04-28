@@ -9,7 +9,7 @@
 <pre><code>
 import datetime
 
-print(type(datetime))  # <class 'module'>
+print(type(datetime))  # (class 'module')
 
 # kreipiamės į funkcionalumą aprašytą datetime faile
 # todėl kode 2 kartus kartojam datetime
