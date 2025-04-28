@@ -31,7 +31,7 @@ print(type(dt_res))  # (class 'datetime.datetime')
 # sudedamąsias dalis(keisis vis išnaujo paleidus, nes ėmėm šio momento datą laiką)
 res_year = dt_res.year
 print(res_year)  # 2024
-print(type(res_year))  # <class 'int'>
+print(type(res_year))  # (class 'int')
 
 print(dt_res.month)
 print(dt_res.day)
