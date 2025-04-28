@@ -18,7 +18,7 @@ print(type(datetime))  # (class 'module')
 # rezultatas yra datetime.datetime objektas
 dt_res = datetime.datetime.today()
 print(dt_res)  # 2024-10-10 10:33:24.596796
-print(type(dt_res))  # <class 'datetime.datetime'>
+print(type(dt_res))  # (class 'datetime.datetime')
 </code></pre>
 
 **Apibendrinimas:** Naudodami datetime.datetime.today(), gauname dabartinę datą ir laiką kaip datetime objektą. Šis objektas saugo tiek datą, tiek laiką ir gali būti naudojamas vėlesniems skaičiavimams ar operacijoms.
@@ -117,7 +117,7 @@ mileniumas = datetime.datetime(2000, 1, 1)
 # laiko skirtumo(laiko tarpo) objektas datetime.timedelta
 skirtumas = dabar - mileniumas
 print(skirtumas)
-print(type(skirtumas))  # <class 'datetime.timedelta'>
+print(type(skirtumas))  # (class 'datetime.timedelta')
 </code></pre>
 
 **Apibendrinimas:** Atimant vieną datetime objektą iš kito, gauname timedelta objektą, kuris rodo skirtumą tarp šių dviejų datų ar laikų. Šis skirtumas gali būti pateikiamas dienomis, valandomis, minutėmis ir sekundėmis.
