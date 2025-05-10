@@ -9,16 +9,16 @@ Sukurti mokyklos duomenų valdymo sistemą naudojant Python objektinį programav
 
 Sukurti Python programą, kuri galėtų atlikti šiuos veiksmus:
 
-Pridėti naujus mokinius į duomenų bazę
-Pridėti naujus mokytojus
-Priskirti mokinius į klases
-Atvaizduoti visus mokinius ir jų informaciją
-Ieškoti mokinių pagal vardą/pavardę
-Atnaujinti mokinio informaciją (pvz., pakeisti klasę)
-Pašalinti mokinį iš sistemos
-Tvarkyti mokinių sąrašus naudojant iteratorius
-Naudoti dekoratorių funkcijoms registruoti
-Naudoti try-except bloką klaidų valdymui
+* Pridėti naujus mokinius į duomenų bazę
+* Pridėti naujus mokytojus
+* Priskirti mokinius į klases
+* Atvaizduoti visus mokinius ir jų informaciją
+* Ieškoti mokinių pagal vardą/pavardę
+* Atnaujinti mokinio informaciją (pvz., pakeisti klasę)
+* Pašalinti mokinį iš sistemos
+* Tvarkyti mokinių sąrašus naudojant iteratorius
+* Naudoti dekoratorių funkcijoms registruoti
+* Naudoti try-except bloką klaidų valdymui
 
 
 ***
