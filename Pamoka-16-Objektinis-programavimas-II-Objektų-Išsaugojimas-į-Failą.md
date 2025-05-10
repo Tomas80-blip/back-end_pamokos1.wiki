@@ -95,10 +95,14 @@ class RaudonasMygtukas(Mygtukas):
 * **Kodėl naudinga:** Metodų perrašymas leidžia modifikuoti ar papildyti paveldėto metodo elgseną. Tai ypač naudinga, kai norime išlaikyti pradinį funkcionalumą, bet pridėti papildomų veiksmų.
 * RaudonasMygtukas perrašo deaktyvuoti() metodą, pridedant logiką, kuri keičia mygtuko spalvą po deaktyvavimo. super() leidžia iškviesti tėvinės klasės metodą prieš pridedant naują funkcionalumą.
 
+
+***
+
+
 # Apibendrinimas
-* Paveldėjimas leidžia kurti bendrą funkcionalumą ir sumažina kodo dubliavimą.
-* Komponavimas suteikia lankstumo kuriant moduliškas ir lengvai keičiamas sistemas.
-* Konstruktorių ir metodų perrašymas leidžia išplėsti arba pritaikyti esamą elgseną specifinėms reikmėms.
+* **Paveldėjimas** leidžia kurti bendrą funkcionalumą ir sumažina kodo dubliavimą.
+* **Komponavimas** suteikia lankstumo kuriant moduliškas ir lengvai keičiamas sistemas.
+* **Konstruktorių ir metodų perrašymas** leidžia išplėsti arba pritaikyti esamą elgseną specifinėms reikmėms.
 * Šie OOP principai padeda kurti struktūrizuotą, lengvai palaikomą ir plečiamą kodą.
 
 # Objektų Išsaugojimas į Failą
