@@ -125,7 +125,7 @@ with sqlite3.connect("pavyzdys.db") as conn:
               ("Tomas", "Tomaitis", "Matematika"))
 </code></pre>
 
-Uždarymo Praktika
+# Uždarymo Praktika
 
 <pre><code>
 # Ryšio uždarymas
