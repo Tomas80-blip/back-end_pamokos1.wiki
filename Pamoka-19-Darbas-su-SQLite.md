@@ -5,7 +5,7 @@ SQLite yra lengvas, integruotas duomenų bazių valdymo mechanizmas, kuris dažn
 
 ***
 
-Prisijungimas prie Duomenų Bazės
+# Prisijungimas prie Duomenų Bazės
 
 <pre><code>
 import sqlite3
