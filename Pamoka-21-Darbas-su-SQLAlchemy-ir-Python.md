@@ -149,9 +149,9 @@ print("Vidutinė kaina:", round(vidurkis))
 ***
 
 # Išvados
-* SQLAlchemy suteikia lankstų būdą valdyti duomenų bazes naudojant Python klases.
-* ORM leidžia dirbti su duomenimis be tiesioginių SQL užklausų, palengvindamas duomenų tvarkymą.
-* Galima atlikti visus pagrindinius duomenų bazės veiksmus: įterpimą, skaitymą, atnaujinimą ir trynimą, naudojant intuityvius metodus.
-* Paieškos, rikiavimo ir skaičiavimų funkcijos leidžia efektyviai manipuliuoti duomenimis ir atlikti analizes.
+* **SQLAlchemy suteikia lankstų būdą valdyti duomenų bazes naudojant Python klases.**
+* **ORM leidžia dirbti su duomenimis be tiesioginių SQL užklausų, palengvindamas duomenų tvarkymą.**
+* **Galima atlikti visus pagrindinius duomenų bazės veiksmus: įterpimą, skaitymą, atnaujinimą ir trynimą, naudojant intuityvius metodus.**
+* **Paieškos, rikiavimo ir skaičiavimų funkcijos leidžia efektyviai manipuliuoti duomenimis ir atlikti analizes.**
 
 SQLAlchemy yra naudingas įrankis tiek mažiems, tiek dideliems projektams, suteikiantis lengvą būdą dirbti su duomenų bazėmis Python aplinkoje.
