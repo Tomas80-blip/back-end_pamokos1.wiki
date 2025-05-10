@@ -40,7 +40,7 @@ with sqlite3.connect("pavyzdys.db") as conn:
 
 ***
 
-Duomenų Skaitymas (SELECT)
+# Duomenų Skaitymas (SELECT)
 
 <pre><code>
 import sqlite3
@@ -54,7 +54,7 @@ with sqlite3.connect("pavyzdys.db") as conn:
 
 ***
 
-Duomenų Atnaujinimas (UPDATE)
+# Duomenų Atnaujinimas (UPDATE)
 
 <pre><code>
 import sqlite3
