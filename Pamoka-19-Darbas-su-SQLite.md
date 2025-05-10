@@ -40,20 +40,6 @@ with sqlite3.connect("pavyzdys.db") as conn:
 
 ***
 
-# Duomenų Skaitymas (SELECT)
-
-<pre><code>
-import sqlite3
-
-# Nuskaitomi visi studentai
-with sqlite3.connect("pavyzdys.db") as conn:
-    c = conn.cursor()
-    for row in c.execute("SELECT * FROM studentai"):
-        print(row)
-</code></pre>
-
-***
-
 Duomenų Skaitymas (SELECT)
 
 <pre><code>
